@@ -10,9 +10,9 @@ Disables the Command + Q (Windows key + Q) keyboard shortcut on Mac because I fa
 
 Follow the prompts and enable the accessibility permission for it.
 
-bash "disable-command-q-native-v8.sh" --restart
+```bash "disable-command-q-native-v8.sh" --restart```
 
-Command+Q will now be disabled.
+Command+Q will now be disabled, this is a permanent state that even persists through restarts and power-off, it will automatically start alongside your startup programs to ensure this.
 
 # Uninstall
 
